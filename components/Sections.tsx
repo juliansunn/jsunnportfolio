@@ -137,18 +137,12 @@ export function About() {
           </ul>
         </div>
         <div className="photos">
-          {about.photos.map((ph) =>
-            ph.src ? (
-              <figure key={ph.caption} className={ph.slot}>
-                <Image src={ph.src} alt={ph.alt} fill sizes="(max-width: 640px) 100vw, 40vw" />
-                <figcaption>{ph.caption}</figcaption>
-              </figure>
-            ) : (
-              <figure key={ph.caption} className={`${ph.slot} ph`} aria-hidden="true">
-                <span>{ph.caption}</span>
-              </figure>
-            ),
-          )}
+          {about.photos.map((ph) => (
+            <figure key={ph.src}>
+              <Image src={ph.src} alt={ph.alt} width={ph.width} height={ph.height} sizes="(max-width: 640px) 50vw, (max-width: 900px) 33vw, 260px" />
+              <figcaption>{ph.caption}</figcaption>
+            </figure>
+          ))}
         </div>
       </div>
     </section>

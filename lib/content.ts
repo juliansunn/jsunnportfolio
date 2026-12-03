@@ -207,12 +207,17 @@ export const about = {
     { mark: "NCAA ×2", text: "Two-time NCAA Division III national champion in tennis at UC Santa Cruz." },
     { mark: "26.2", text: "Still running marathons." },
   ],
-  // src: null renders a placeholder until the real photo is added to /public/photos.
   photos: [
-    { src: "/profile-photo.png", alt: "Julian Sunn", caption: "Me", slot: "p1" },
-    { src: "/family.png", alt: "Julian with his family", caption: "Family", slot: "p2" },
-    { src: null, alt: "", caption: "Photo: Kona 2015 finish", slot: "p3" },
-    { src: null, alt: "", caption: "Photo: tennis, UCSC", slot: "p4" },
-    { src: null, alt: "", caption: "Photo: Santa Cruz coast", slot: "p5" },
+    { src: "/photos/family.jpg", alt: "Julian with his wife, two daughters and two dogs in a red wagon at a Christmas tree farm", caption: "Family", width: 1200, height: 1600 },
+    { src: "/photos/kona-finish.jpg", alt: "Julian celebrating with fists clenched on the Ironman World Championship finish line in Kona", caption: "Kona 2015 finish", width: 521, height: 347 },
+    { src: "/photos/wildflower-run.jpg", alt: "Julian running toward the Wildflower Triathlon finish in 2016", caption: "Wildflower 2016", width: 1290, height: 1600 },
+    { src: "/photos/sc-sunrise.jpg", alt: "Sunrise over the Santa Cruz wharf and Monterey Bay", caption: "Santa Cruz sunrise", width: 1600, height: 1200 },
+    { src: "/photos/alcatraz.jpg", alt: "Julian running a dirt trail below the Golden Gate Bridge during the San Francisco Triathlon at Alcatraz", caption: "SF Triathlon at Alcatraz", width: 1066, height: 1600 },
+    { src: "/photos/kona-after.jpg", alt: "Julian covering his face with emotion just after finishing in Kona", caption: "Kona, just after", width: 521, height: 347 },
+    { src: "/photos/tennis-ucsc.jpg", alt: "Julian serving on a tennis court at UC Santa Cruz", caption: "Tennis, UCSC", width: 604, height: 453 },
+    { src: "/photos/santa-rosa.jpg", alt: "Julian high-fiving a spectator on the run course at Ironman Santa Rosa", caption: "Ironman Santa Rosa", width: 1600, height: 1200 },
+    { src: "/photos/wedding.jpg", alt: "Julian and his wife kissing on their wedding day", caption: "Wedding", width: 1066, height: 1600 },
+    { src: "/photos/wildflower-bike.jpg", alt: "Julian in the aero position on the Wildflower Triathlon bike course", caption: "Wildflower bike", width: 1290, height: 1600 },
+    { src: "/photos/sc-sunset.jpg", alt: "Sun setting into the ocean beside a Santa Cruz cliff, a pelican gliding over a breaking wave", caption: "Santa Cruz sunset", width: 1200, height: 1600 },
   ],
 } as const;
