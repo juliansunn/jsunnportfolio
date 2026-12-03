@@ -57,7 +57,7 @@ export const projects: Project[] = [
       "Rung started as senior and staff interview prep and now teaches any subject. It tracks a rating for every concept over a prerequisite graph, plans practice where you succeed 70 to 85% of the time, and schedules reviews with FSRS.",
     detail:
       "It grades code, whiteboard drawings, spoken answers and math, and a tutor teaches at the edge of what you know.",
-    links: [{ label: "Ask me for a demo", href: "mailto:juliansunn@gmail.com?subject=Rung%20demo" }],
+    links: [{ label: "Open Rung", href: "https://rung-web-umber.vercel.app" }],
     viz: "rating",
     vizCaption: "Rating per domain, climbing toward the target level",
     vizNote: "illustrative",
@@ -80,10 +80,17 @@ export const projects: Project[] = [
     viz: "erg",
     vizCaption: "Sample ERG session the trainer holds for you",
     vizNote: "4 × 8 min",
+    shot: {
+      src: "/shots/torch-1.png",
+      alt: "Torch trainer screen: interval list on the left, live power holding 180 W in ERG mode, and the workout's power chart",
+      caption: "ERG intervals on a KICKR, holding target",
+      width: 1600,
+      height: 1000,
+    },
   },
   {
     slug: "metabolism",
-    name: "Metabolism Simulator",
+    name: "Santorio",
     kind: "How diet, timing, exercise, sleep and stress shape metabolism",
     status: { label: "Live", tone: "live" },
     accent: "#2F7D6B",
@@ -91,13 +98,13 @@ export const projects: Project[] = [
       "An interactive model that runs from minutes to years. An animated body map shows the liver, pancreas, muscle and fat responding, alongside glucose, insulin and ketone curves, then long-term HbA1c and body composition with responder ranges.",
     detail:
       "Every variable is labeled with how you'd actually measure it, and the engine runs in a Web Worker so the UI stays smooth.",
-    links: [{ label: "Open the simulator", href: "https://metabolism-simulator.vercel.app" }],
+    links: [{ label: "Open Santorio", href: "https://metabolism-simulator.vercel.app" }],
     viz: "glucose",
     vizCaption: "Glucose (solid) and insulin across two meals",
     vizNote: "one day",
     shot: {
       src: "/shots/metabolism-1.png",
-      alt: "Metabolism Simulator: diet and timing controls on the left, an animated body map with the liver selected, and daily metabolic readouts",
+      alt: "Santorio: diet and timing controls on the left, an animated body map with the liver selected, and daily metabolic readouts",
       caption: "Keto scenario, day 1, liver selected",
       width: 1600,
       height: 1000,

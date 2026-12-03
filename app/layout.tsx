@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.juliansunn.com"),
   title: "Julian Sunn, AI platform engineer",
   description:
-    "Senior software engineer on the AI platform team at Virta Health. Before software, 13 years as a biotech scientist. Builder of Rung, Torch and Metabolism Simulator.",
+    "Senior software engineer on the AI platform team at Virta Health. Before software, 13 years as a biotech scientist. Builder of Rung, Torch and Santorio.",
   openGraph: {
     title: "Julian Sunn, AI platform engineer",
     description: "I build the AI platform other engineers ship on.",
